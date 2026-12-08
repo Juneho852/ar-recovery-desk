@@ -1,0 +1,9 @@
+invoice_id,customer_name,invoice_date,due_date,amount,amount_paid,description,po_number
+IMP-2026-001,Kowloon Bay Electronics Trading Ltd,2026-09-15,2026-10-15,48500.00,0,Air freight HKG to SIN 600 kg chargeable,PO-77120
+IMP-2026-002,Golden Bauhinia Garments Ltd,2026-09-22,2026-11-06,23800.00,10000.00,LCL consolidation Hong Kong to Manila 4.1 cbm,PO-55102
+IMP-2026-003,Golden Bauhinia Garments Ltd,2026-10-08,,15600.00,0,Customs clearance and documentation,
+IMP-2026-004,Lion Rock Precision Tools Ltd,2026-10-12,2026-12-11,132400.00,0,Ocean freight FCL 1x40'HQ Hong Kong to Hamburg,PO-90311
+IMP-2026-005,Tai Po Precision Components Ltd,2026-10-20,2026-11-19,9850.00,9850.00,Cross-border trucking Hong Kong to Dongguan,PO-41876
+IMP-2026-006,Lion Rock Precision Tools Ltd,2026-11-03,2026-12-18,61200.00,0,"Warehouse storage and handling, October",PO-90355
+IMP-2026-007,Clearwater Bay Organic Foods Ltd,2026-11-10,2026-12-10,18750.00,5000.00,Cold-chain trucking and reefer plug-in charges,PO-12004
+IMP-2026-008,Clearwater Bay Organic Foods Ltd,2026-11-25,,27300.00,0,Air freight HKG to NRT 310 kg chargeable,PO-12019
