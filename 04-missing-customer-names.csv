@@ -1,0 +1,7 @@
+customer_name,invoice_number,invoice_date,due_date,currency,outstanding_amount,original_invoice_amount,amount_paid,invoice_status,customer_email,payment_terms,purchase_order_number,account_owner,dispute_status,notes
+North Point Printing Ltd,MC-001,2026-10-01,2026-11-01,HKD,2000.00,2000.00,0,Awaiting payment,,Net 30,,,,
+,MC-002,2026-10-02,2026-11-02,HKD,2500.00,2500.00,0,Awaiting payment,,Net 30,,,,
+North Point Printing Ltd,MC-003,2026-10-03,2026-11-03,HKD,3000.00,3000.00,0,Awaiting payment,,Net 30,,,,
+  ,MC-004,2026-10-04,2026-11-04,HKD,3500.00,3500.00,0,Awaiting payment,,Net 30,,,,
+Chai Wan Metal Works Ltd,MC-005,2026-10-05,2026-11-05,HKD,4000.00,4000.00,0,Awaiting payment,,Net 30,,,,
+,MC-006,2026-10-06,2026-11-06,HKD,4500.00,4500.00,0,Awaiting payment,,Net 30,,,,

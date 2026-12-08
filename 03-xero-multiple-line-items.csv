@@ -1,0 +1,10 @@
+ContactName,EmailAddress,InvoiceNumber,Reference,InvoiceDate,DueDate,Total,InvoiceAmountPaid,InvoiceAmountDue,Description,Quantity,UnitAmount,LineAmount,AccountCode,Currency,Type,Status
+Cheung Sha Wan Textiles Ltd,accounts@cheung.example,INV-0451,PO-451,15/09/2026,15/10/2026,15850.00,0.00,15850.00,Ocean freight 1x40HQ,1,12800.00,12800.00,200,HKD,ACCREC,AUTHORISED
+Cheung Sha Wan Textiles Ltd,accounts@cheung.example,INV-0451,PO-451,15/09/2026,15/10/2026,15850.00,0.00,15850.00,THC,1,2150.00,2150.00,200,HKD,ACCREC,AUTHORISED
+Cheung Sha Wan Textiles Ltd,accounts@cheung.example,INV-0451,PO-451,15/09/2026,15/10/2026,15850.00,0.00,15850.00,Documentation fee,2,450.00,900.00,200,HKD,ACCREC,AUTHORISED
+Cheung Sha Wan Textiles Ltd,accounts@cheung.example,INV-0458,PO-458,28/09/2026,28/10/2026,18774.00,5000.00,13774.00,Air freight HKG-FRA,420,38.50,16170.00,200,HKD,ACCREC,AUTHORISED
+Cheung Sha Wan Textiles Ltd,accounts@cheung.example,INV-0458,PO-458,28/09/2026,28/10/2026,18774.00,5000.00,13774.00,Fuel surcharge,420,6.20,2604.00,200,HKD,ACCREC,AUTHORISED
+Kennedy Town Coffee Roasters Ltd,accounts@kennedy.example,INV-0460,PO-460,02/10/2026,01/11/2026,7800.00,0.00,7800.00,Trucking HK-SZ,3,2600.00,7800.00,200,HKD,ACCREC,AUTHORISED
+Kennedy Town Coffee Roasters Ltd,accounts@kennedy.example,INV-0461,PO-461,05/10/2026,04/11/2026,11760.00,17760.00,-6000.00,Warehouse storage,1,9600.00,9600.00,200,HKD,ACCREC,PAID
+Kennedy Town Coffee Roasters Ltd,accounts@kennedy.example,INV-0461,PO-461,05/10/2026,04/11/2026,11760.00,17760.00,-6000.00,Handling,12,180.00,2160.00,200,HKD,ACCREC,PAID
+Cheung Sha Wan Textiles Ltd,accounts@cheung.example,CN-0012,PO-012,10/10/2026,10/10/2026,-2150.00,0.00,-2150.00,Credit: overcharged THC,1,-2150.00,-2150.00,200,HKD,ACCRECCREDIT,AUTHORISED

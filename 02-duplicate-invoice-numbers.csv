@@ -1,0 +1,9 @@
+customer_name,invoice_number,invoice_date,due_date,currency,outstanding_amount,original_invoice_amount,amount_paid,invoice_status,customer_email,payment_terms,purchase_order_number,account_owner,dispute_status,notes
+Lantau Marine Supplies Ltd,LM-1001,2026-07-01,2026-07-31,HKD,5000.00,5000.00,0,Awaiting payment,,Net 30,PO-5500,,,Same invoice as in file 01
+Lantau Marine Supplies Ltd,LM-1006,2026-07-31,2026-08-30,HKD,3000.00,11877.50,8877.50,Partially paid,,Net 30,,,,Updated balance: part payment received
+Kwun Tong Toys Ltd,DUP-2001,2026-09-01,2026-10-01,HKD,8800.00,8800.00,0,Awaiting payment,,Net 30,,,,
+Kwun Tong Toys Ltd,DUP-2001,2026-09-01,2026-10-01,HKD,8800.00,8800.00,0,Awaiting payment,,Net 30,,,,
+Kwun Tong Toys Ltd,DUP-2002,2026-09-05,2026-10-05,HKD,4200.00,4200.00,0,Awaiting payment,,Net 30,,,,
+Yau Tong Paper Products Ltd,DUP-2002,2026-09-06,2026-10-06,HKD,1500.00,1500.00,0,Awaiting payment,,Net 30,,,,
+Mong Kok Mobile Accessories Ltd,HL-2606-0001,2026-06-03,2026-07-03,HKD,2500.00,2500.00,0,Awaiting payment,,Net 30,,,,Number clashes with a demo invoice of another customer
+Kwun Tong Toys Ltd,DUP-2003,2026-09-10,2026-10-10,HKD,6100.00,6100.00,0,Awaiting payment,,Net 30,,,,

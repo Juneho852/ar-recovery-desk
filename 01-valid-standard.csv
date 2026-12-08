@@ -1,0 +1,21 @@
+customer_name,invoice_number,invoice_date,due_date,currency,outstanding_amount,original_invoice_amount,amount_paid,invoice_status,customer_email,payment_terms,purchase_order_number,account_owner,dispute_status,notes
+Lantau Marine Supplies Ltd,LM-1001,2026-07-01,2026-07-31,HKD,5000.00,5000.00,0,Awaiting payment,ap@lantau.example,Net 30,PO-5500,Grace Wong,,Sea freight shipment 1
+Sha Tin Precision Tools Co. Ltd,LM-1002,2026-07-07,2026-08-21,HKD,6375.50,6375.50,0,Awaiting payment,ap@sha.example,Net 45,PO-5501,Grace Wong,,Sea freight shipment 2
+Victoria Peak Wine Merchants Limited,LM-1003,2026-07-13,2026-09-11,HKD,7751.00,7751.00,0,Awaiting payment,ap@victoria.example,Net 60,PO-5502,Grace Wong,,Sea freight shipment 3
+Tai Po Organic Foods Ltd,LM-1004,2026-07-19,2026-08-18,HKD,9126.50,9126.50,0,Awaiting payment,ap@tai.example,Net 30,PO-5503,Grace Wong,Missing proof of delivery,Sea freight shipment 4
+Aberdeen Seafood Exporters Ltd,LM-1005,2026-07-25,2026-09-08,HKD,10502.00,10502.00,0,Awaiting payment,ap@aberdeen.example,Net 45,PO-5504,Grace Wong,,Sea freight shipment 5
+Lantau Marine Supplies Ltd,LM-1006,2026-07-31,2026-09-29,HKD,11877.50,11877.50,0,Awaiting payment,ap@lantau.example,Net 60,PO-5505,Grace Wong,,Sea freight shipment 6
+Sha Tin Precision Tools Co. Ltd,LM-1007,2026-08-06,2026-09-05,HKD,13253.00,13253.00,0,Awaiting payment,ap@sha.example,Net 30,PO-5506,Grace Wong,,Sea freight shipment 7
+Victoria Peak Wine Merchants Limited,LM-1008,2026-08-12,2026-09-26,HKD,14628.50,14628.50,0,Awaiting payment,ap@victoria.example,Net 45,PO-5507,Grace Wong,,Sea freight shipment 8
+Tai Po Organic Foods Ltd,LM-1009,2026-08-18,2026-10-17,HKD,16004.00,16004.00,0,Awaiting payment,ap@tai.example,Net 60,PO-5508,Grace Wong,,Sea freight shipment 9
+Aberdeen Seafood Exporters Ltd,LM-1010,2026-08-24,2026-09-23,HKD,17379.50,17379.50,0,Awaiting payment,ap@aberdeen.example,Net 30,PO-5509,Grace Wong,,Sea freight shipment 10
+Lantau Marine Supplies Ltd,LM-1011,2026-08-30,2026-10-14,HKD,18755.00,18755.00,0,Awaiting payment,ap@lantau.example,Net 45,PO-5510,Grace Wong,,Sea freight shipment 11
+Sha Tin Precision Tools Co. Ltd,LM-1012,2026-09-05,2026-11-04,HKD,20130.50,20130.50,0,Awaiting payment,ap@sha.example,Net 60,PO-5511,Grace Wong,,Sea freight shipment 12
+Victoria Peak Wine Merchants Limited,LM-1013,2026-09-11,2026-10-11,HKD,21506.00,21506.00,0,Awaiting payment,ap@victoria.example,Net 30,PO-5512,Grace Wong,,Sea freight shipment 13
+Tai Po Organic Foods Ltd,LM-1014,2026-09-17,2026-11-01,HKD,22881.50,22881.50,0,Awaiting payment,ap@tai.example,Net 45,PO-5513,Grace Wong,,Sea freight shipment 14
+Aberdeen Seafood Exporters Ltd,LM-1015,2026-09-23,2026-11-22,HKD,24257.00,24257.00,0,Awaiting payment,ap@aberdeen.example,Net 60,PO-5514,Grace Wong,,Sea freight shipment 15
+Lantau Marine Supplies Ltd,LM-1016,2026-09-29,2026-10-29,HKD,25632.50,25632.50,0,Awaiting payment,ap@lantau.example,Net 30,PO-5515,Grace Wong,,Sea freight shipment 16
+Sha Tin Precision Tools Co. Ltd,LM-1017,2026-10-05,2026-11-19,HKD,27008.00,27008.00,0,Awaiting payment,ap@sha.example,Net 45,PO-5516,Grace Wong,,Sea freight shipment 17
+Victoria Peak Wine Merchants Limited,LM-1018,2026-10-11,2026-12-10,HKD,28383.50,28383.50,0,Awaiting payment,ap@victoria.example,Net 60,PO-5517,Grace Wong,,Sea freight shipment 18
+Tai Po Organic Foods Ltd,LM-1019,2026-10-17,2026-11-16,HKD,29759.00,29759.00,0,Awaiting payment,ap@tai.example,Net 30,PO-5518,Grace Wong,,Sea freight shipment 19
+Aberdeen Seafood Exporters Ltd,LM-1020,2026-10-23,2026-12-07,HKD,31134.50,31134.50,0,Awaiting payment,ap@aberdeen.example,Net 45,PO-5519,Grace Wong,,Sea freight shipment 20

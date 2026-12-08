@@ -1,0 +1,9 @@
+customer_name,invoice_number,invoice_date,due_date,currency,outstanding_amount,original_invoice_amount,amount_paid,invoice_status,customer_email,payment_terms,purchase_order_number,account_owner,dispute_status,notes
+Wong Chuk Hang Studio Ltd,DT-001,31/02/2026,30/03/2026,HKD,1000.00,1000.00,0,Awaiting payment,,Net 30,,,,
+Wong Chuk Hang Studio Ltd,DT-002,2026-13-01,2026-12-31,HKD,1250.00,1250.00,0,Awaiting payment,,Net 30,,,,
+Wong Chuk Hang Studio Ltd,DT-003,next week,2026-12-31,HKD,1500.00,1500.00,0,Awaiting payment,,Net 30,,,,
+Wong Chuk Hang Studio Ltd,DT-004,15/10/2026,14/11/2026,HKD,1750.00,1750.00,0,Awaiting payment,,Net 30,,,,
+Wong Chuk Hang Studio Ltd,DT-005,8 Dec 2026,7 Jan 2027,HKD,2000.00,2000.00,0,Awaiting payment,,Net 30,,,,
+Wong Chuk Hang Studio Ltd,DT-006,46300,46330,HKD,2250.00,2250.00,0,Awaiting payment,,Net 30,,,,
+Wong Chuk Hang Studio Ltd,DT-007,10/25/2026,11/24/2026,HKD,2500.00,2500.00,0,Awaiting payment,,Net 30,,,,
+Wong Chuk Hang Studio Ltd,DT-008,2026/10/05,2026/11/04,HKD,2750.00,2750.00,0,Awaiting payment,,Net 30,,,,

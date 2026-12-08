@@ -1,0 +1,7 @@
+customer_name,invoice_number,invoice_date,due_date,currency,outstanding_amount,original_invoice_amount,amount_paid,invoice_status,customer_email,payment_terms,purchase_order_number,account_owner,dispute_status,notes
+Ap Lei Chau Boatyard Ltd,MD-001,2026-10-01,2026-10-31,HKD,7000.00,7000.00,0,Awaiting payment,,Net 30,,,,
+Ap Lei Chau Boatyard Ltd,MD-002,2026-10-03,,HKD,7100.00,7100.00,0,Awaiting payment,,Net 45,,,,
+Ap Lei Chau Boatyard Ltd,MD-003,2026-10-05,,HKD,7200.00,7200.00,0,Awaiting payment,,30 days,,,,
+Ap Lei Chau Boatyard Ltd,MD-004,2026-10-07,,HKD,7300.00,7300.00,0,Awaiting payment,,,,,,
+Ap Lei Chau Boatyard Ltd,MD-005,2026-10-09,,HKD,7400.00,7400.00,0,Awaiting payment,,COD,,,,
+Ap Lei Chau Boatyard Ltd,MD-006,2026-10-11,,HKD,7500.00,7500.00,0,Awaiting payment,,see contract,,,,

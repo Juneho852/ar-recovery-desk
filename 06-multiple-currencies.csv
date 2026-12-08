@@ -1,0 +1,10 @@
+customer_name,invoice_number,invoice_date,due_date,currency,outstanding_amount,original_invoice_amount,amount_paid,invoice_status,customer_email,payment_terms,purchase_order_number,account_owner,dispute_status,notes
+Tung Chung Airfreight Partners Ltd,MCUR-001,2026-09-01,2026-10-01,HKD,"45,600.00",,,Awaiting payment,,Net 30,,,,
+Discovery Bay Trading Co Ltd,MCUR-002,2026-09-02,2026-10-02,USD,"US$5,850.00",,,Awaiting payment,,Net 30,,,,
+Tung Chung Airfreight Partners Ltd,MCUR-003,2026-09-03,2026-10-03,CNY,"RMB 38,000",,,Awaiting payment,,Net 30,,,,
+Discovery Bay Trading Co Ltd,MCUR-004,2026-09-04,2026-10-04,EUR,"€ 4,200.50",,,Awaiting payment,,Net 30,,,,
+Tung Chung Airfreight Partners Ltd,MCUR-005,2026-09-05,2026-10-05,USD,12000,,,Awaiting payment,,Net 30,,,,
+Discovery Bay Trading Co Ltd,MCUR-006,2026-09-06,2026-10-06,hkd,"HK$9,800",,,Awaiting payment,,Net 30,,,,
+Tung Chung Airfreight Partners Ltd,MCUR-007,2026-09-07,2026-10-07,,"3,300.00",,,Awaiting payment,,Net 30,,,,
+Discovery Bay Trading Co Ltd,MCUR-008,2026-09-08,2026-10-08,XYZ,1000,,,Awaiting payment,,Net 30,,,,
+Tung Chung Airfreight Partners Ltd,MCUR-009,2026-09-09,2026-10-09,Dollars,500,,,Awaiting payment,,Net 30,,,,
